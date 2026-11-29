@@ -1,14 +1,14 @@
 const LINK_TELEGRAM='https://t.me/spesialedition';
 const LINK_SMARTLINK='https://uplcm.com/4/10416869';
 const DATA_SALURAN=[
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/trCKP2', situs:'https://vjjdeyracduk.my.id/Profitable'},
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/eQr8UV', situs:'https://vjjdeyracduk.my.id/Profitable/1'},
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/HQh488', situs:'https://vjjdeyracduk.my.id/Profitable/2'},
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/Pz6qGe', situs:'https://vjjdeyracduk.my.id/Profitable/3'},
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/2hjRxF', situs:'https://vjjdeyracduk.my.id/Profitable/4'},
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/xhkMSE', situs:'https://vjjdeyracduk.my.id/Profitable/5'},
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/rgHMHm', situs:'https://vjjdeyracduk.my.id/Profitable/6'},
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/mqqzyW', situs:'https://vjjdeyracduk.my.id/Profitable/7'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX-S7czbkAA9dcT.jpg', situs:'https://vjjdeyracduk.my.id/Profitable'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX-cwW2bcAAEcV2.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/1'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX-UnX2bwAAijfn.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/2'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX6PYjOa8AA0I8d.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/3'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX9QtNWa0AAKUzL.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/4'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX_DLirbYAAf0z8.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/5'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0029.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/6'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/MG-20261126-WA0031.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/7'},
 ];
 
 if(document.getElementById('channels')){
