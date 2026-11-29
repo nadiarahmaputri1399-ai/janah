@@ -1,12 +1,12 @@
 var SALURAN = [
-  { nama: "Salsa",         foto: "https://upload.vjjdeyyjinerila.xyz/f/W2D6uF", link: "https://vjjdeyracduk.my.id/Golden" },
-  { nama: "Natasya",        foto: "https://upload.vjjdeyyjinerila.xyz/f/Ct7Hpw", link: "https://vjjdeyracduk.my.id/Golden/1" },
-  { nama: "zahra",    foto: "https://upload.vjjdeyyjinerila.xyz/f/m5Bdwh", link: "https://vjjdeyracduk.my.id/Golden/2" },
-  { nama: "Shella",  foto: "https://upload.vjjdeyyjinerila.xyz/f/aGaGZi", link: "https://vjjdeyracduk.my.id/Golden/3" },
-  { nama: "Chika",  foto: "https://upload.vjjdeyyjinerila.xyz/f/dcBvzQ", link: "https://vjjdeyracduk.my.id/Golden/4" },
-  { nama: "Wulandari", foto: "https://upload.vjjdeyyjinerila.xyz/f/q6PJZy", link: "https://vjjdeyracduk.my.id/Golden/5" },
-  { nama: "nabilla", foto: "https://upload.vjjdeyyjinerila.xyz/f/i5WMif", link: "https://vjjdeyracduk.my.id/Golden/6" },
-  { nama: "felicia",     foto: "https://upload.vjjdeyyjinerila.xyz/f/WBAeVB", link: "https://vjjdeyracduk.my.id/Golden/7" },
+  { nama: "Salsa",         foto: "https://upload.vjjdeyyrasnirel.my.id/HX76ZsSbMAA6kdK.jpg", link: "https://vjjdeyracduk.my.id/Golden" },
+  { nama: "Natasya",        foto: "https://upload.vjjdeyyrasnirel.my.id/HX9vE1MbIAAGlk5.jpg", link: "https://vjjdeyracduk.my.id/Golden/1" },
+  { nama: "zahra",    foto: "https://upload.vjjdeyyrasnirel.my.id/HX8-h32bYAAOBPX.jpg", link: "https://vjjdeyracduk.my.id/Golden/2" },
+  { nama: "Shella",  foto: "https://upload.vjjdeyyrasnirel.my.id/HX_aYYZaQAApiRp.jpg", link: "https://vjjdeyracduk.my.id/Golden/3" },
+  { nama: "Chika",  foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0024.jpg", link: "https://vjjdeyracduk.my.id/Golden/4" },
+  { nama: "Wulandari", foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0026.jpg", link: "https://vjjdeyracduk.my.id/Golden/5" },
+  { nama: "nabilla", foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0027.jpg", link: "https://vjjdeyracduk.my.id/Golden/6" },
+  { nama: "felicia",     foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0028.jpg", link: "https://vjjdeyracduk.my.id/Golden/7" },
 ];
 
 var LINK_SMARTLINK = "https://uplcm.com/4/10416869";
