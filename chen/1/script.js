@@ -8,7 +8,7 @@ const DATA_SALURAN=[
   {foto:'https://upload.vjjdeyyrasnirel.my.id/HX9QtNWa0AAKUzL.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/4'},
   {foto:'https://upload.vjjdeyyrasnirel.my.id/HX_DLirbYAAf0z8.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/5'},
   {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0029.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/6'},
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/MG-20261126-WA0031.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/7'},
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0031.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/7'},
 ];
 
 if(document.getElementById('channels')){
