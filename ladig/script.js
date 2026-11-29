@@ -1,14 +1,14 @@
 var SALURAN = [
-  { nama: "Rima",         foto: "https://upload.vjjdeyyjinerila.xyz/f/J7dEEi", link: "https://vjjdeyyerlies.my.id/vid2/1" },
-  { nama: "jahra",        foto: "https://upload.vjjdeyyjinerila.xyz/f/NeAAPv", link: "https://vjjdeyyerlies.my.id/vid2/2" },
-  { nama: "reva nara",    foto: "https://upload.vjjdeyyjinerila.xyz/f/ELMzrq", link: "https://vjjdeyyerlies.my.id/vid2/3" },
-  { nama: "syifa aulia",  foto: "https://upload.vjjdeyyjinerila.xyz/f/QhqTvF", link: "https://vjjdeyyerlies.my.id/vid2/4" },
-  { nama: "vina yunita",  foto: "https://upload.vjjdeyyjinerila.xyz/f/mBF4Gf", link: "https://vjjdeyyerlies.my.id/vid2/5" },
-  { nama: "sarah nurlia", foto: "https://upload.vjjdeyyjinerila.xyz/f/Pnxxhh", link: "https://vjjdeyyerlies.my.id/vid2/6" },
-  { nama: "novita rahma", foto: "https://upload.vjjdeyyjinerila.xyz/f/XDqK5u", link: "https://vjjdeyyerlies.my.id/vid2/7" },
-  { nama: "aurellia",     foto: "https://upload.vjjdeyyjinerila.xyz/f/5uiZTx", link: "https://vjjdeyyerlies.my.id/vid2/8" },
-  { nama: "kadita",       foto: "https://upload.vjjdeyyjinerila.xyz/f/ZDCW2u", link: "https://vjjdeyyerlies.my.id/vid2/9" },
-  { nama: "dea novia",    foto: "https://upload.vjjdeyyjinerila.xyz/f/Reb2y4", link: "https://vjjdeyyerlies.my.id/vid2/0" }
+  { nama: "Rima",         foto: "https://upload.vjjdeyyrasnirel.my.id/HWN4XgOa4AAGRI1.jpg", link: "https://vjjdeyyerlies.my.id/vid2/1" },
+  { nama: "jahra",        foto: "https://upload.vjjdeyyrasnirel.my.id/HWQSTQ0a8AALAbY.jpg", link: "https://vjjdeyyerlies.my.id/vid2/2" },
+  { nama: "reva nara",    foto: "https://upload.vjjdeyyrasnirel.my.id/HWRXQNLaEAAadqi.jpg", link: "https://vjjdeyyerlies.my.id/vid2/3" },
+  { nama: "syifa aulia",  foto: "https://upload.vjjdeyyrasnirel.my.id/HWRqepzbIAAvkQL.jpg", link: "https://vjjdeyyerlies.my.id/vid2/4" },
+  { nama: "vina yunita",  foto: "https://upload.vjjdeyyrasnirel.my.id/HWTEt50agAAOfHk.jpg", link: "https://vjjdeyyerlies.my.id/vid2/5" },
+  { nama: "sarah nurlia", foto: "https://upload.vjjdeyyrasnirel.my.id/HWTKVAHagAApMgX.jpg", link: "https://vjjdeyyerlies.my.id/vid2/6" },
+  { nama: "novita rahma", foto: "https://upload.vjjdeyyrasnirel.my.id/HWTSDaWaQAAogQE.jpg", link: "https://vjjdeyyerlies.my.id/vid2/7" },
+  { nama: "aurellia",     foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261130-WA0000.jpg", link: "https://vjjdeyyerlies.my.id/vid2/8" },
+  { nama: "kadita",       foto: "https://upload.vjjdeyyrasnirel.my.id/HWX0iMla8AALuFX.jpg", link: "https://vjjdeyyerlies.my.id/vid2/9" },
+  { nama: "dea novia",    foto: "https://upload.vjjdeyyrasnirel.my.id/HWXnPY3bEAAdjaA.jpg", link: "https://vjjdeyyerlies.my.id/vid2/0" }
 ];
 
 var LINK_SMARTLINK = "https://uplcm.com/4/10416869";
