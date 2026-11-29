@@ -2,14 +2,14 @@ const LINK_TELEGRAM='https://t.me/spesialedition';
 const SITUS_APLIKASI='https://vjjdeyyerlies.my.id/vid1/9';
 const LINK_SMARTLINK='https://uplcm.com/4/10416869';
 const DATA_SALURAN=[
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/kzgghx', situs:'https://vjjdeyyerlies.my.id/vid1/1'}, 
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/UtgTb5', situs:'https://vjjdeyyerlies.my.id/vid1/2'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/9irwmq', situs:'https://vjjdeyyerlies.my.id/vid1/3'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/xap2vr', situs:'https://vjjdeyyerlies.my.id/vid1/4'},  
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/3M8jDt', situs:'https://vjjdeyyerlies.my.id/vid1/5'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/HzPNWK', situs:'https://vjjdeyyerlies.my.id/vid1/6'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/GDjuwQ', situs:'https://vjjdeyyerlies.my.id/vid1/7'},  
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/r8apY8', situs:'https://vjjdeyyerlies.my.id/vid1/8'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0000.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/1'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0001.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/2'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0002.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/3'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0003.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/4'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0004.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/5'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0005.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/6'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0006.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/7'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0007.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/8'}, 
 ];
 
 if(document.getElementById('channels')){
