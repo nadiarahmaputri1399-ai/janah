@@ -1,14 +1,14 @@
 var SALURAN = [
-  { nama: "viora",         foto: "https://upload.vjjdeyyjinerila.xyz/f/n2yQdD", link: "https://vjjdeyycelinari.my.id/zujing/1" },
-  { nama: "syakirah",        foto: "https://upload.vjjdeyyjinerila.xyz/f/rBenZn", link: "https://vjjdeyycelinari.my.id/zujing/2" },
-  { nama: "dellaputri",    foto: "https://upload.vjjdeyyjinerila.xyz/f/8HeCN6", link: "https://vjjdeyycelinari.my.id/zujing/3" },
-  { nama: "vanisa",  foto: "https://upload.vjjdeyyjinerila.xyz/f/asMNQK", link: "https://vjjdeyycelinari.my.id/zujing/4" },
-  { nama: "syahrina",  foto: "https://upload.vjjdeyyjinerila.xyz/f/bQCNia", link: "https://vjjdeyycelinari.my.id/zujing/5" },
-  { nama: "beyleinne", foto: "https://upload.vjjdeyyjinerila.xyz/f/LGDrxq", link: "https://vjjdeyycelinari.my.id/zujing/6" },
-  { nama: "herawati", foto: "https://upload.vjjdeyyjinerila.xyz/f/jwN4vH", link: "https://vjjdeyycelinari.my.id/zujing/7" },
-  { nama: "isabella",     foto: "https://upload.vjjdeyyjinerila.xyz/f/CukRus", link: "https://vjjdeyycelinari.my.id/zujing/8" },
-  { nama: "Laura",       foto: "https://upload.vjjdeyyjinerila.xyz/f/CFaigf", link: "https://vjjdeyycelinari.my.id/zujing/9" },
-  { nama: "yulianti",    foto: "https://upload.vjjdeyyjinerila.xyz/f/iLsaCw", link: "https://vjjdeyycelinari.my.id/zujing/0" }
+  { nama: "viora",         foto: "https://upload.vjjdeyyrasnirel.my.id/HX5jPeybUAANji8.jpg", link: "https://vjjdeyycelinari.my.id/zujing/1" },
+  { nama: "syakirah",        foto: "https://upload.vjjdeyyrasnirel.my.id/HX9rqJZbkAAtXIa.jpg", link: "https://vjjdeyycelinari.my.id/zujing/2" },
+  { nama: "dellaputri",    foto: "https://upload.vjjdeyyrasnirel.my.id/HX_KY2cagAAikXU.jpg", link: "https://vjjdeyycelinari.my.id/zujing/3" },
+  { nama: "vanisa",  foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0044.jpg", link: "https://vjjdeyycelinari.my.id/zujing/4" },
+  { nama: "syahrina",  foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0045.jpg", link: "https://vjjdeyycelinari.my.id/zujing/5" },
+  { nama: "beyleinne", foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0047.jpg", link: "https://vjjdeyycelinari.my.id/zujing/6" },
+  { nama: "herawati", foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0048.jpg", link: "https://vjjdeyycelinari.my.id/zujing/7" },
+  { nama: "isabella",     foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0050.jpg", link: "https://vjjdeyycelinari.my.id/zujing/8" },
+  { nama: "Laura",       foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0051.jpg", link: "https://vjjdeyycelinari.my.id/zujing/9" },
+  { nama: "yulianti",    foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0052.jpg", link: "https://vjjdeyycelinari.my.id/zujing/0" }
 ];
 
 var LINK_SMARTLINK = "https://uplcm.com/4/10416869";
