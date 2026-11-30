@@ -2,14 +2,14 @@ const LINK_TELEGRAM='https://t.me/spesialedition';
 const SITUS_APLIKASI='https://vjjdeyycelinari.my.id/likeyi/9';
 const LINK_SMARTLINK='https://uplcm.com/4/10416869';
 const DATA_SALURAN=[
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/2FFqwn', situs:'https://vjjdeyycelinari.my.id/likeyi/1'}, 
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/kpMx4h', situs:'https://vjjdeyycelinari.my.id/likeyi/2'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/pGvfDi', situs:'https://vjjdeyycelinari.my.id/likeyi/3'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/8upC4v', situs:'https://vjjdeyycelinari.my.id/likeyi/4'},  
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/YgPKYT', situs:'https://vjjdeyycelinari.my.id/likeyi/5'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/waKid2', situs:'https://vjjdeyycelinari.my.id/likeyi/6'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/XYxMnW', situs:'https://vjjdeyycelinari.my.id/likeyi/7'},  
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/sXZ2se', situs:'https://vjjdeyycelinari.my.id/likeyi/8'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0025.jpg', situs:'https://vjjdeyycelinari.my.id/likeyi/1'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0053.jpg', situs:'https://vjjdeyycelinari.my.id/likeyi/2'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0054.jpg', situs:'https://vjjdeyycelinari.my.id/likeyi/3'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0055.jpg', situs:'https://vjjdeyycelinari.my.id/likeyi/4'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0056.jpg', situs:'https://vjjdeyycelinari.my.id/likeyi/5'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0057.jpg', situs:'https://vjjdeyycelinari.my.id/likeyi/6'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0058.jpg', situs:'https://vjjdeyycelinari.my.id/likeyi/7'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0059.jpg', situs:'https://vjjdeyycelinari.my.id/likeyi/8'}, 
 ];
 
 if(document.getElementById('channels')){
