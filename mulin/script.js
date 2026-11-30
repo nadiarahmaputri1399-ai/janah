@@ -1,14 +1,14 @@
 var SALURAN = [
-  { nama: "vinaa",         foto: "https://upload.vjjdeyyjinerila.xyz/f/En9XHp", link: "https://vjjdeyycelinari.my.id/chen/0" },
-  { nama: "nitavior",        foto: "https://upload.vjjdeyyjinerila.xyz/f/uE5Kvb", link: "https://vjjdeyycelinari.my.id/chen/1" },
-  { nama: "onaolive",    foto: "https://upload.vjjdeyyjinerila.xyz/f/f4duFd", link: "https://vjjdeyycelinari.my.id/chen/2" },
-  { nama: "stefani",  foto: "https://upload.vjjdeyyjinerila.xyz/f/fCw6Zn", link: "https://vjjdeyycelinari.my.id/chen/3" },
-  { nama: "araamelia",  foto: "https://upload.vjjdeyyjinerila.xyz/f/dtVnus", link: "https://vjjdeyycelinari.my.id/chen/4" },
-  { nama: "wdyaandin", foto: "https://upload.vjjdeyyjinerila.xyz/f/Avhdv9", link: "https://vjjdeyycelinari.my.id/chen/5" },
-  { nama: "lidiawaty", foto: "https://upload.vjjdeyyjinerila.xyz/f/GThwXd", link: "https://vjjdeyycelinari.my.id/chen/6" },
-  { nama: "dewiputri",     foto: "https://upload.vjjdeyyjinerila.xyz/f/W3bhuC", link: "https://vjjdeyycelinari.my.id/chen/7" },
-  { nama: "citraa",       foto: "https://upload.vjjdeyyjinerila.xyz/f/XNpsmZ", link: "https://vjjdeyycelinari.my.id/chen/8" },
-  { nama: "naylaa",    foto: "https://upload.vjjdeyyjinerila.xyz/f/zyKHUp", link: "https://vjjdeyycelinari.my.id/chen/9" }
+  { nama: "vinaa",         foto: "https://upload.vjjdeyyrasnirel.my.id/HX8V4Eva0AA4CBA.jpg", link: "https://vjjdeyycelinari.my.id/chen/0" },
+  { nama: "nitavior",        foto: "https://upload.vjjdeyyrasnirel.my.id/HX9EwQ9acAE3NQV.jpg", link: "https://vjjdeyycelinari.my.id/chen/1" },
+  { nama: "onaolive",    foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0033.jpg", link: "https://vjjdeyycelinari.my.id/chen/2" },
+  { nama: "stefani",  foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0034.jpg", link: "https://vjjdeyycelinari.my.id/chen/3" },
+  { nama: "araamelia",  foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0035.jpg", link: "https://vjjdeyycelinari.my.id/chen/4" },
+  { nama: "wdyaandin", foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0036.jpg", link: "https://vjjdeyycelinari.my.id/chen/5" },
+  { nama: "lidiawaty", foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0037.jpg", link: "https://vjjdeyycelinari.my.id/chen/6" },
+  { nama: "dewiputri",     foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0038.jpg", link: "https://vjjdeyycelinari.my.id/chen/7" },
+  { nama: "citraa",       foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0039.jpg", link: "https://vjjdeyycelinari.my.id/chen/8" },
+  { nama: "naylaa",    foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0040.jpg", link: "https://vjjdeyycelinari.my.id/chen/9" }
 ];
 
 var LINK_SMARTLINK = "https://uplcm.com/4/10416869";
