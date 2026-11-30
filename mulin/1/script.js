@@ -13,7 +13,6 @@ const DATA_SALURAN=[
   {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261201-WA0000.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/9'},  
   {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261201-WA0001.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/0'}, 
 ];
-];
 
 if(document.getElementById('channels')){
 const toast=document.getElementById('toast');
