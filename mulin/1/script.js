@@ -2,14 +2,17 @@ const LINK_TELEGRAM='https://t.me/spesialedition';
 const SITUS_APLIKASI='https://vjjdeyycelinari.my.id/mulin';
 const LINK_SMARTLINK='https://uplcm.com/4/10416869';
 const DATA_SALURAN=[
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/cnxpLL', situs:'https://vjjdeyycelinari.my.id/mulin/1'}, 
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/ZMzFNh', situs:'https://vjjdeyycelinari.my.id/mulin/2'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/hzAdYP', situs:'https://vjjdeyycelinari.my.id/mulin/3'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/K4avp2', situs:'https://vjjdeyycelinari.my.id/mulin/4'},  
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/S3WkrA', situs:'https://vjjdeyycelinari.my.id/mulin/5'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/tbuZkw', situs:'https://vjjdeyycelinari.my.id/mulin/6'},   
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/uErnkN', situs:'https://vjjdeyycelinari.my.id/mulin/7'},  
-  {foto:'https://upload.vjjdeyyjinerila.xyz/f/ZGez8K', situs:'https://vjjdeyycelinari.my.id/mulin/8'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX-AKYja8AAP8BT.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/1'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX-aDFeaYAALBtn.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/2'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX-hDOxbUAAyMdg.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/3'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX5enawaAAEqQqe.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/4'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX6y9dsaIAAvFWs.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/5'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/HX8V6m3bkAASEot.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/6'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0042.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/7'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0043.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/8'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261201-WA0000.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/9'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261201-WA0001.jpg', situs:'https://vjjdeyycelinari.my.id/mulin/0'}, 
+];
 ];
 
 if(document.getElementById('channels')){
