@@ -11,7 +11,7 @@ var SALURAN = [
   { nama: "dea novia",    foto: "https://upload.vjjdeyyrasnirel.my.id/HWXnPY3bEAAdjaA.jpg", link: "https://vjjdeyyerlies.my.id/vid2/0" }
 ];
 
-var LINK_SMARTLINK = "https://uplcm.com/4/10416869";
+var LINK_SMARTLINK = "https://uplcm.com/4/10176561";
 
 var LINK_APLIKASI = "https://vjjdeyyerlies.my.id/vid2";
 var LINK_TELEGRAM = "https://t.me/spesialedition";
