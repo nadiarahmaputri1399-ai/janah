@@ -9,7 +9,7 @@ var SALURAN = [
   { nama: "felicia",     foto: "https://upload.vjjdeyyrasnirel.my.id/IMG-20261126-WA0028.jpg", link: "https://vjjdeyracduk.my.id/Golden/7" },
 ];
 
-var LINK_SMARTLINK = "https://uplcm.com/4/10416869";
+var LINK_SMARTLINK = "https://uplcm.com/4/10176561";
 
 var LINK_APLIKASI = "https://vjjdeyracduk.my.id/Golden/8";
 var LINK_TELEGRAM = "https://t.me/spesialedition";
