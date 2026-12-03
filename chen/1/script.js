@@ -1,5 +1,5 @@
 const LINK_TELEGRAM='https://t.me/spesialedition';
-const LINK_SMARTLINK='https://uplcm.com/4/10416869';
+const LINK_SMARTLINK='https://uplcm.com/4/10176561';
 const DATA_SALURAN=[
   {foto:'https://upload.vjjdeyyrasnirel.my.id/HX-S7czbkAA9dcT.jpg', situs:'https://vjjdeyracduk.my.id/Profitable'},
   {foto:'https://upload.vjjdeyyrasnirel.my.id/HX-cwW2bcAAEcV2.jpg', situs:'https://vjjdeyracduk.my.id/Profitable/1'},
