@@ -1,6 +1,6 @@
 const LINK_TELEGRAM='https://t.me/spesialedition';
 const SITUS_APLIKASI='https://vjjdeyyerlies.my.id/vid1/9';
-const LINK_SMARTLINK='https://uplcm.com/4/10416869';
+const LINK_SMARTLINK='https://uplcm.com/4/10176561';
 const DATA_SALURAN=[
   {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0000.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/1'}, 
   {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261102-WA0001.jpg', situs:'https://vjjdeyyerlies.my.id/vid1/2'},   
