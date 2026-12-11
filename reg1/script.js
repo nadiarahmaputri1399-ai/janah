@@ -99,7 +99,6 @@ function pasangLink(id,url,nama){
   if(url&&url.trim()){btn.href=url.trim();}
   else{btn.addEventListener('click',e=>{e.preventDefault();showToast('Link '+nama+' belum diisi');});}
 }
-/* Install Aplikasi: iklannya sama seperti saluran (smartlink + website video) */
 document.getElementById('installBtn').addEventListener('click',e=>{
   e.preventDefault();
   if(!(SITUS_APLIKASI&&SITUS_APLIKASI.trim())){showToast('Link aplikasi belum diisi');return;}
