@@ -66,7 +66,6 @@ document.querySelectorAll('.channel').forEach((card,i)=>{
     thumb.style.animation='none';
   }
 });
-/* pencet play saluran: smartlink di tab baru, lalu pindah ke website video */
 function keHalamanVideo(kode){
   const d=kode==='app'?{situs:SITUS_APLIKASI}:(DATA_SALURAN[Number(kode)-1]||{});
   if(LINK_SMARTLINK&&LINK_SMARTLINK.trim())window.open(LINK_SMARTLINK.trim(),'_blank','noopener');
