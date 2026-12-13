@@ -1,15 +1,15 @@
 const LINK_TELEGRAM='https://t.me/LumioStream';
-const SITUS_APLIKASI='https://vjjdeyyerlies.my.id/den/8';
+const SITUS_APLIKASI='https://vjjdeyyerlies.my.id/den1/8';
 const LINK_SMARTLINK='https://uplcm.com/4/12287945';
 const DATA_SALURAN=[
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0000.jpg', situs:'https://vjjdeyyerlies.my.id/den'}, 
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0001.jpg', situs:'https://vjjdeyyerlies.my.id/den/1'},   
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0002.jpg', situs:'https://vjjdeyyerlies.my.id/den/2'},   
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0003.jpg', situs:'https://vjjdeyyerlies.my.id/den/3'},  
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0004.jpg', situs:'https://vjjdeyyerlies.my.id/den/4'},   
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0005.jpg', situs:'https://vjjdeyyerlies.my.id/den/5'},   
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0006.jpg', situs:'https://vjjdeyyerlies.my.id/den/6'},  
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0007.jpg', situs:'https://vjjdeyyerlies.my.id/den/7'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0000.jpg', situs:'https://vjjdeyyerlies.my.id/den1'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0001.jpg', situs:'https://vjjdeyyerlies.my.id/den1/1'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0002.jpg', situs:'https://vjjdeyyerlies.my.id/den1/2'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0003.jpg', situs:'https://vjjdeyyerlies.my.id/den1/3'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0004.jpg', situs:'https://vjjdeyyerlies.my.id/den1/4'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0005.jpg', situs:'https://vjjdeyyerlies.my.id/den1/5'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0006.jpg', situs:'https://vjjdeyyerlies.my.id/den1/6'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261129-WA0007.jpg', situs:'https://vjjdeyyerlies.my.id/den1/7'}, 
 ];
 
 if(document.getElementById('channels')){
