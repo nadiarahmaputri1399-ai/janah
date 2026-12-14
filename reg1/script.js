@@ -1,14 +1,14 @@
 const LINK_TELEGRAM='https://t.me/LumioStream';
 const LINK_SMARTLINK='https://uplcm.com/4/12194616';
 const DATA_SALURAN=[
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0011.jpg', situs:'http://vjjdeyyerlies.my.id/olie1'}, 
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0010.jpg', situs:'http://vjjdeyyerlies.my.id/olie1/1'},   
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0009.jpg', situs:'http://vjjdeyyerlies.my.id/olie1/2'},   
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0008.jpg', situs:'http://vjjdeyyerlies.my.id/olie1/3'},  
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0007.jpg', situs:'http://vjjdeyyerlies.my.id/olie1/4'},   
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0012.jpg', situs:'http://vjjdeyyerlies.my.id/olie1/5'},   
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0013.jpg', situs:'http://vjjdeyyerlies.my.id/olie1/6'},  
-  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0014.jpg', situs:'http://vjjdeyyerlies.my.id/olie1/7'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0011.jpg', situs:'http://vjjdeyyerlies.my.id/reg'}, 
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0010.jpg', situs:'http://vjjdeyyerlies.my.id/reg/1'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0009.jpg', situs:'http://vjjdeyyerlies.my.id/reg/2'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0008.jpg', situs:'http://vjjdeyyerlies.my.id/reg/3'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0007.jpg', situs:'http://vjjdeyyerlies.my.id/reg/4'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0012.jpg', situs:'http://vjjdeyyerlies.my.id/reg/5'},   
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0013.jpg', situs:'http://vjjdeyyerlies.my.id/reg/6'},  
+  {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0014.jpg', situs:'http://vjjdeyyerlies.my.id/reg/7'}, 
 ];
 
 if(document.getElementById('channels')){
