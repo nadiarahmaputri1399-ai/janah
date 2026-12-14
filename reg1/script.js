@@ -1,5 +1,5 @@
 const LINK_TELEGRAM='https://t.me/LumioStream';
-const LINK_SMARTLINK='https://uplcm.com/4/12194616';
+const LINK_SMARTLINK='';
 const DATA_SALURAN=[
   {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0011.jpg', situs:'http://vjjdeyyerlies.my.id/reg'}, 
   {foto:'https://upload.vjjdeyyrasnirel.my.id/IMG-20261205-WA0010.jpg', situs:'http://vjjdeyyerlies.my.id/reg/1'},   
